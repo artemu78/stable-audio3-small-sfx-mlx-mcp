@@ -1,0 +1,6 @@
+.DS_Store
+.venv/
+__pycache__/
+/local-sfx/model/
+output/
+*.wav
